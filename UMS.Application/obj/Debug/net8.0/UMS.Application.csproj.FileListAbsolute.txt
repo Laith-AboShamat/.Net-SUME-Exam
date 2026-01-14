@@ -1,0 +1,15 @@
+C:\dev\SUME-Exam\UMS.Application\bin\Debug\net8.0\UMS.Application.deps.json
+C:\dev\SUME-Exam\UMS.Application\bin\Debug\net8.0\UMS.Application.dll
+C:\dev\SUME-Exam\UMS.Application\bin\Debug\net8.0\UMS.Application.pdb
+C:\dev\SUME-Exam\UMS.Application\bin\Debug\net8.0\UMS.Domain.dll
+C:\dev\SUME-Exam\UMS.Application\bin\Debug\net8.0\UMS.Domain.pdb
+C:\dev\SUME-Exam\UMS.Application\obj\Debug\net8.0\UMS.Application.csproj.AssemblyReference.cache
+C:\dev\SUME-Exam\UMS.Application\obj\Debug\net8.0\UMS.Application.GeneratedMSBuildEditorConfig.editorconfig
+C:\dev\SUME-Exam\UMS.Application\obj\Debug\net8.0\UMS.Application.AssemblyInfoInputs.cache
+C:\dev\SUME-Exam\UMS.Application\obj\Debug\net8.0\UMS.Application.AssemblyInfo.cs
+C:\dev\SUME-Exam\UMS.Application\obj\Debug\net8.0\UMS.Application.csproj.CoreCompileInputs.cache
+C:\dev\SUME-Exam\UMS.Application\obj\Debug\net8.0\UMS.Appl.9D98CF68.Up2Date
+C:\dev\SUME-Exam\UMS.Application\obj\Debug\net8.0\UMS.Application.dll
+C:\dev\SUME-Exam\UMS.Application\obj\Debug\net8.0\refint\UMS.Application.dll
+C:\dev\SUME-Exam\UMS.Application\obj\Debug\net8.0\UMS.Application.pdb
+C:\dev\SUME-Exam\UMS.Application\obj\Debug\net8.0\ref\UMS.Application.dll

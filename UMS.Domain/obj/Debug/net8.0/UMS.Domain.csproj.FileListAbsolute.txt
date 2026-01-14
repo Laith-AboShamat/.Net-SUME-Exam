@@ -1,0 +1,11 @@
+C:\dev\SUME-Exam\UMS.Domain\bin\Debug\net8.0\UMS.Domain.deps.json
+C:\dev\SUME-Exam\UMS.Domain\bin\Debug\net8.0\UMS.Domain.dll
+C:\dev\SUME-Exam\UMS.Domain\bin\Debug\net8.0\UMS.Domain.pdb
+C:\dev\SUME-Exam\UMS.Domain\obj\Debug\net8.0\UMS.Domain.GeneratedMSBuildEditorConfig.editorconfig
+C:\dev\SUME-Exam\UMS.Domain\obj\Debug\net8.0\UMS.Domain.AssemblyInfoInputs.cache
+C:\dev\SUME-Exam\UMS.Domain\obj\Debug\net8.0\UMS.Domain.AssemblyInfo.cs
+C:\dev\SUME-Exam\UMS.Domain\obj\Debug\net8.0\UMS.Domain.csproj.CoreCompileInputs.cache
+C:\dev\SUME-Exam\UMS.Domain\obj\Debug\net8.0\UMS.Domain.dll
+C:\dev\SUME-Exam\UMS.Domain\obj\Debug\net8.0\refint\UMS.Domain.dll
+C:\dev\SUME-Exam\UMS.Domain\obj\Debug\net8.0\UMS.Domain.pdb
+C:\dev\SUME-Exam\UMS.Domain\obj\Debug\net8.0\ref\UMS.Domain.dll
